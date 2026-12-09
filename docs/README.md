@@ -37,3 +37,4 @@ Installation and usage instructions are available in the [User Documentation](<U
 Progress towards KPIs:
 
 * 04/03/2026: Collected a corpus of data sharing agreements.
+* 08/12/2026: Improved support for machine-processable contractual terms through updated ODRL translation and contract validity-period formatting, with Keycloak authentication and shared user mapping supporting integration with the Negotiation Manager and Consent Manager.
